@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/orbital-infinity.svg" alt="Infinity-44 · Rahul Patil · orbital interface" width="100%" />
+  <img src="assets/orbital-infinity.svg?v=2" alt="Infinity-44 · Rahul Patil · orbital interface" width="100%" />
 </p>
 
 ## Hey, I'm Rahul.
