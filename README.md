@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/orbital-infinity.svg" alt="Infinity-44 — a minimal orbital infinity in ice blue and violet" width="100%" />
+  <img src="assets/orbital-infinity.svg" alt="Infinity-44 · Rahul Patil · orbital interface" width="100%" />
 </p>
 
 ## Hey, I'm Rahul.
 
-I'm a computer engineering student interested in software, mathematics and financial markets. I like understanding how things work and building things I can learn from.
+Computer engineering student interested in software, mathematics and financial markets.
 
----
+<br />
 
-### Featured · [MarketSense](https://github.com/Infinity-44/MarketSense)
+<a href="https://github.com/Infinity-44/MarketSense">
+  <img src="assets/marketsense.svg" alt="Featured project: MarketSense — market behaviour, risk and anomaly analysis. Explore repository." width="100%" />
+</a>
 
-A machine-learning project for exploring market behaviour, historical risk and unusual price movements. Built with a Streamlit dashboard for NSE and historical data, experimental price and direction estimates, and model comparisons.
-
-<sub>Python · Streamlit · scikit-learn · Plotly</sub>
+I'm building MarketSense to explore financial data through machine learning, with a Streamlit dashboard for historical risk, anomaly detection and experimental price and direction estimates.
 
 [Explore MarketSense →](https://github.com/Infinity-44/MarketSense)

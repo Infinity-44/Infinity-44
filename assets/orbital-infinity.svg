@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Infinity-44 — orbital infinity</title>
-  <desc id="desc">An ice-blue and muted-violet infinity curve surrounded by fine orbital rings on a midnight background.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1220"/><stop offset="1" stop-color="#131426"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#a8cadb"/><stop offset=".5" stop-color="#95b4d3"/><stop offset="1" stop-color="#9a8dbd"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="#697fa4" stop-opacity=".13"/><stop offset="1" stop-color="#697fa4" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#aec9e3" stroke-opacity=".035"/></pattern>
-  </defs>
-  <rect width="1200" height="360" rx="12" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="12" fill="url(#grid)"/>
-  <ellipse cx="600" cy="150" rx="340" ry="170" fill="url(#halo)"/>
-  <g fill="none" stroke="#8096b8">
-    <ellipse cx="600" cy="145" rx="246" ry="67" transform="rotate(-16 600 145)" stroke-opacity=".3"/>
-    <ellipse cx="600" cy="145" rx="213" ry="84" transform="rotate(20 600 145)" stroke-opacity=".17"/>
-    <path d="M326 145h24m500 0h24M600 34v15m0 193v15" stroke-opacity=".3"/>
-  </g>
-  <path d="M600 145C555 84 496 82 479 119C449 185 525 217 600 145C675 73 751 105 721 171C704 208 645 206 600 145Z" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="822" cy="100" r="4" fill="#a8cadb"/>
-  <circle cx="408" cy="78" r="2.5" fill="#9a8dbd"/>
-  <text x="600" y="287" text-anchor="middle" fill="#d0dce8" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="23" letter-spacing="9">INFINITY-44</text>
-  <path d="M548 311h104" stroke="#8f88b0" stroke-opacity=".5"/>
-  <path d="M28 52V28h24m1096 0h24v24M28 308v24h24m1096 0h24v-24" fill="none" stroke="#7f96b5" stroke-opacity=".35"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">Infinity-44 — orbital interface</title><desc id="d">Minimal midnight interface with an orbital infinity, ice blue lines, violet accents and technical typography.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1423"/><stop offset="1" stop-color="#17172b"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#b2d4e4"/><stop offset="1" stop-color="#a398c7"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a0b9d3" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="10" fill="url(#bg)"/><rect width="1200" height="330" rx="10" fill="url(#grid)"/>
+<g fill="none" stroke="#637b9b" stroke-opacity=".35"><path d="M28 60V28h32m1080 0h32v32M28 270v32h32m1080 0h32v-32"/><path d="M52 76h1096M52 264h1096"/></g>
+<g font-family="monospace" font-size="11" letter-spacing="2" fill="#8197b2"><text x="53" y="54">INFINITY / 044</text><text x="1147" y="54" text-anchor="end">SOFTWARE · MATHEMATICS · MARKETS</text></g>
+<g transform="translate(322 168)" fill="none">
+<ellipse rx="174" ry="51" transform="rotate(-19)" stroke="#89a7c6" stroke-opacity=".5"/>
+<ellipse rx="148" ry="66" transform="rotate(25)" stroke="#9b8dbb" stroke-opacity=".28"/>
+<circle r="102" stroke="#7c91b2" stroke-opacity=".13" stroke-dasharray="2 8"/>
+<path d="M0 0C-43-58-99-58-112-21C-135 41-67 68 0 0C67-68 135-41 112 21C99 58 43 58 0 0Z" stroke="url(#ink)" stroke-width="3.2"/>
+<path d="M-191 0h15m352 0h15M0-104v12m0 184v12" stroke="#849bbb" stroke-opacity=".6"/>
+<circle cx="160" cy="-47" r="3.5" fill="#b2d4e4" stroke="none"/>
+<circle cx="-127" cy="-52" r="2.5" fill="#a398c7" stroke="none"/>
+</g>
+<path d="M564 112v108" stroke="#7489a7" stroke-opacity=".25"/>
+<text x="626" y="163" font-family="monospace" font-size="42" letter-spacing="7" fill="#d7e4ef">INFINITY-44</text>
+<text x="629" y="200" font-family="monospace" font-size="13" letter-spacing="4" fill="#92a8bf">RAHUL PATIL</text>
+<g fill="#8295af" font-family="monospace" font-size="10" letter-spacing="2"><text x="53" y="291">COMPUTER ENGINEERING</text><text x="1147" y="291" text-anchor="end">MUMBAI, INDIA</text></g>
 </svg>

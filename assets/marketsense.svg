@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">Featured project — MarketSense</title><desc id="d">Market behaviour, risk and anomaly analysis. Python, Streamlit, scikit-learn and Plotly. Explore repository.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#15182b"/></linearGradient><linearGradient id="line"><stop stop-color="#a8cada"/><stop offset="1" stop-color="#9b8fbe"/></linearGradient></defs>
+<rect x=".5" y=".5" width="1199" height="259" rx="10" fill="url(#bg)" stroke="#2b3549"/>
+<path d="M34 34v192" stroke="url(#line)" stroke-width="2"/>
+<g font-family="monospace"><text x="62" y="48" fill="#9aaac4" font-size="11" letter-spacing="3">FEATURED PROJECT / 01</text>
+<text x="60" y="103" fill="#dae6ef" font-size="36" letter-spacing="1">MarketSense</text>
+<text x="62" y="140" fill="#a6b8cb" font-size="15">Market behaviour, risk &amp; anomaly analysis.</text>
+<text x="62" y="177" fill="#8196b0" font-size="12">Python · Streamlit · scikit-learn · Plotly</text>
+<text x="62" y="222" fill="#b3cedf" font-size="13">EXPLORE REPOSITORY →</text></g>
+<g transform="translate(835 62)" fill="none"><path d="M0 0v142h307" stroke="#637995" stroke-opacity=".3"/><path d="M0 35h307M0 71h307M0 107h307M77 0v142m77-142v142m77-142v142" stroke="#7284a3" stroke-opacity=".1"/>
+<path d="M0 110L24 100L47 106L72 78L96 84L122 54L146 68L170 48L193 57L219 24L245 39L270 17L307 28" stroke="url(#line)" stroke-width="2"/>
+<circle cx="219" cy="24" r="7" stroke="#aa9bc9"/><circle cx="219" cy="24" r="2" fill="#aa9bc9" stroke="none"/>
+<path d="M0 142L24 130L47 136L72 108L96 114L122 84L146 98L170 78L193 87L219 54L245 69L270 47L307 58" stroke="#7389a9" stroke-opacity=".22"/>
+</g>
+</svg>
