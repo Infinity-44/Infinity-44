@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/orbital-infinity.svg" alt="Infinity-44 — a minimal orbital infinity in ice blue and violet" width="100%" />
+</p>
 
-<!--
-**Infinity-44/Infinity-44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hey, I'm Rahul.
 
-Here are some ideas to get you started:
+I'm a computer engineering student interested in software, mathematics and financial markets. I like understanding how things work and building things I can learn from.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured · [MarketSense](https://github.com/Infinity-44/MarketSense)
+
+A machine-learning project for exploring market behaviour, historical risk and unusual price movements. Built with a Streamlit dashboard for NSE and historical data, experimental price and direction estimates, and model comparisons.
+
+<sub>Python · Streamlit · scikit-learn · Plotly</sub>
+
+[Explore MarketSense →](https://github.com/Infinity-44/MarketSense)
